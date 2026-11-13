@@ -1,0 +1,33 @@
+# Зависимости (переустановятся внутри образа)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose*
+
+# Документация
+README.md
+LICENSE
+*.md
+docs/
+
+# Тесты и CI
+.github/
+tests/
+coverage/
