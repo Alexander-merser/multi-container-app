@@ -13,7 +13,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=for-the-badge)](http://makeapullrequest.com)
-[![Maintained](https://img.shields.io/badge/Maintained%3F-yes-green.svg?style=for-the-badge)](https://github.com/Alexander-merser/docker-compose-stack/graphs/commit-activity)
+[![Maintained](https://img.shields.io/badge/Maintained%3F-yes-green.svg?style=for-the-badge)](https://github.com/Alexander-merser/multi-container-app/graphs/commit-activity)
 
 </div>
 
@@ -535,7 +535,7 @@ copies of the Software...
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alexgun355@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/@Mlnk_alex)
 
-💬 Есть вопросы или предложения? Откройте [Issue](https://github.com/Alexander-merser/docker-compose-stack/issues) или напишите напрямую!
+💬 Есть вопросы или предложения? Откройте [Issue](https://github.com/Alexander-merser/multi-container-app/issues) или напишите напрямую!
 
 </div>
 
