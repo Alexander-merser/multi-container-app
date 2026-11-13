@@ -40,7 +40,7 @@ htmlcov/
 # 🐹 Go (reader/)
 # ============================================
 # Бинарники
-#reader
+reader
 reader.exe
 *.exe
 *.test
