@@ -1,0 +1,57 @@
+version: '3.8'
+
+services:
+  web:
+    build: ./web
+    container_name: app-web
+    ports:
+      - "5000:5000"
+    environment:
+      - WRITER_URL=http://writer:8083
+      - READER_URL=http://reader:8082
+    depends_on:
+      - writer
+      - reader
+    networks:
+      - app-network
+
+  writer:
+    build: ./writer
+    container_name: app-writer
+    ports:
+      - "8083:8083"
+    environment:
+      - REDIS_HOST=redis
+    depends_on:
+      - redis
+    networks:
+      - app-network
+
+  reader:
+    build: ./reader
+    container_name: app-reader
+    ports:
+      - "8082:8082"
+    environment:
+      - REDIS_HOST=redis
+    depends_on:
+      - redis
+    networks:
+      - app-network
+
+  redis:
+    image: redis:7-alpine
+    container_name: app-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    networks:
+      - app-network
+
+volumes:
+  redis-data:
+
+networks:
+  app-network:
+    driver: bridge
