@@ -1,0 +1,37 @@
+# Бинарники и артефакты (будут пересобраны в multi-stage build)
+reader
+reader.exe
+*.exe
+*.test
+*.out
+
+# Go vendor (если не используете)
+vendor/
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose*
+
+# Документация
+README.md
+LICENSE
+*.md
+docs/
+
+# CI
+.github/
+tests/
