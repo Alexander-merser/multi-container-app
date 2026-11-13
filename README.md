@@ -194,7 +194,7 @@ multi-container-app/
 ### 1️⃣ Клонирование репозитория
 
 ```bash
-git clone https://github.com/your-username/multi-container-app.git
+git clone https://github.com/Alexander-merser/multi-container-app.git
 cd multi-container-app
 ```
 
